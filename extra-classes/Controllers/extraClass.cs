@@ -150,7 +150,7 @@ namespace extra_classes.Controllers
             string contractPath = System.IO.Path.Combine(AppContext.BaseDirectory, "Documents", "learner_contract.pdf");
 
             string emailText = $"Dear {firstName},\n\n" +
-                               $"Welcome to Sesi Mathebe Remote Extra Classes! Thank you for registering. We are thrilled to have you join our community of learners.\n\n" +
+                               $"Welcome to Ithute Remote Extra Classes! Thank you for registering. We are thrilled to have you join our community of learners.\n\n" +
                                $"Please find the enrolment contract attached to this email. Kindly have the parent/guardian print, complete and sign it.\n\n" +
                                $"To complete your registration, please reply to this email and attach the following 3 documents:\n\n" +
                                $"1. Proof of payment\n" +
@@ -166,7 +166,7 @@ namespace extra_classes.Controllers
 
             return await SendEmail(
                 toEmail,
-                "Welcome to Sesi Mathebe Remote Extra Classes - Documents Required to Complete Your Registration",
+                "Welcome to Ithute Remote Extra Classes - Documents Required to Complete Your Registration",
                 emailText,
                 null,
                 contractPath);
@@ -198,7 +198,7 @@ namespace extra_classes.Controllers
                 }
 
                 var message = new MimeMessage();
-                message.From.Add(new MailboxAddress("Sesi Mathebe", fromAddress));
+                message.From.Add(new MailboxAddress("Ithute Remote", fromAddress));
                 message.To.Add(toMailbox);
                 message.Subject = subject;
 

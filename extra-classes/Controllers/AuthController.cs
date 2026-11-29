@@ -213,7 +213,7 @@ SET PasswordHash = @H, AccessActivated = 1, PaymentVerified = 1,
             string body =
                 $"Dear {firstName},\n\n" +
                 "Great news! We have received and verified your proof of payment, signed contract and school report card. " +
-                "Your access to Sesi Mathebe Remote Extra Classes is now active.\n\n" +
+                "Your access to Ithute Remote Extra Classes is now active.\n\n" +
                 "Your login details:\n" +
                 $"Email: {toEmail}\n" +
                 $"Temporary password: {tempPassword}\n\n" +
@@ -221,7 +221,7 @@ SET PasswordHash = @H, AccessActivated = 1, PaymentVerified = 1,
                 "If you have any questions, reply to this email.\n\n" +
                 "Best regards,\nThe SM Remote Extra Classes Team";
 
-            return _email.SendAsync(toEmail, "Your access to Sesi Mathebe Remote Extra Classes is active", body);
+            return _email.SendAsync(toEmail, "Your access to Ithute Remote Extra Classes is active", body);
         }
 
         // ---------- Quiz attempts: learner saves one ----------
