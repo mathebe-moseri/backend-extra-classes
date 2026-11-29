@@ -150,23 +150,23 @@ namespace extra_classes.Controllers
             string contractPath = System.IO.Path.Combine(AppContext.BaseDirectory, "Documents", "learner_contract.pdf");
 
             string emailText = $"Dear {firstName},\n\n" +
-                               $"Welcome to Ithute Remote Extra Classes! Thank you for registering. We are thrilled to have you join our community of learners.\n\n" +
+                               $"Welcome to Ithute Remote! Thank you for registering. We are thrilled to have you join our community of learners.\n\n" +
                                $"Please find the enrolment contract attached to this email. Kindly have the parent/guardian print, complete and sign it.\n\n" +
                                $"To complete your registration, please reply to this email and attach the following 3 documents:\n\n" +
                                $"1. Proof of payment\n" +
                                $"2. Your latest school report card\n" +
                                $"3. The signed contract (attached to this email)\n\n" +
-                               $"Please note: you will only be allowed to log in and access your classes once your payment has been verified, " +
+                               $"Please note: you will only be allowed to log in and access your study guide once your payment has been verified, " +
                                $"your signed contract has been received and your report card has been shared with us.\n\n" +
                                $"We will let you know as soon as everything has been checked and your access is activated.\n\n" +
-                               $"If you have any questions or need assistance, feel free to reply to this email or contact us at sesimathebe.remote.extraclasses@gmail.com.\n\n" +
+                               $"If you have any questions or need assistance, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
                                $"We look forward to supporting your learning journey.\n\n" +
                                $"Best regards,\n" +
-                               $"The SM Remote Extra Classes Team";
+                               $"The Ithute Remote Team";
 
             return await SendEmail(
                 toEmail,
-                "Welcome to Ithute Remote Extra Classes - Documents Required to Complete Your Registration",
+                "Welcome to Ithute Remote - Documents Required to Complete Your Registration",
                 emailText,
                 null,
                 contractPath);

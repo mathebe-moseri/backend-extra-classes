@@ -219,7 +219,7 @@ SET PasswordHash = @H, AccessActivated = 1, PaymentVerified = 1,
                 $"Temporary password: {tempPassword}\n\n" +
                 "To log in, open our website and click the Log in button. You will be asked to choose your own password the first time you log in.\n\n" +
                 "If you have any questions, reply to this email.\n\n" +
-                "Best regards,\nThe SM Remote Extra Classes Team";
+                "Best regards,\nThe Ithute Remote Team";
 
             return _email.SendAsync(toEmail, "Your access to Ithute Remote Extra Classes is active", body);
         }
