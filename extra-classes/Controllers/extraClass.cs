@@ -29,7 +29,7 @@ namespace extra_classes.Controllers
                 return Unauthorized();
             
             string query = @"SELECT Id, LearnerFirstName, LearnerSurname, Grade, Email, SchoolName,
-                             ParentFullName, ParentCell, CreatedAt, PaymentVerified,
+                             ParentFullName, ParentCell, LearnerCell, CreatedAt, PaymentVerified,
                              ContractReceived, ReportCardReceived, AccessActivated
                              FROM ClassRegistrations";
             DataTable table = new DataTable();
@@ -65,7 +65,9 @@ namespace extra_classes.Controllers
 
             string query = @"
                 INSERT INTO ClassRegistrations
-                (LearnerFirstName, LearnerSurname, Grade, Email, SchoolName, ParentFullName, ParentCell)
+                (LearnerFirstName, LearnerSurname, Grade, Email, SchoolName, ParentFullName, ParentCell, LearnerCell)
+                VALUES
+                (@LearnerFirstName, @LearnerSurname, @Grade, @Email, @SchoolName, @ParentFullName, @ParentCell, @LearnerCell)"";
                 VALUES
                 (@LearnerFirstName, @LearnerSurname, @Grade, @Email, @SchoolName, @ParentFullName, @ParentCell)";
             string SqlDataSource = _configuration.GetConnectionString("mathebe");
@@ -82,6 +84,7 @@ namespace extra_classes.Controllers
                     cmd.Parameters.AddWithValue("@SchoolName", learner.SchoolName ?? string.Empty);
                     cmd.Parameters.AddWithValue("@ParentFullName", learner.ParentFullName ?? string.Empty);
                     cmd.Parameters.AddWithValue("@ParentCell", learner.ParentCell ?? string.Empty);
+                    cmd.Parameters.AddWithValue("@LearnerCell", learner.LearnerCell ?? string.Empty);
                     cmd.ExecuteNonQuery();
                 }
             }
@@ -243,6 +246,7 @@ namespace extra_classes.Controllers
             public string SchoolName { get; set; }
             public string ParentFullName { get; set; }
             public string ParentCell { get; set; }
+            public string LearnerCell { get; set; }
         }
 
         public class ContactMessage
