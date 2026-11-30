@@ -67,9 +67,7 @@ namespace extra_classes.Controllers
                 INSERT INTO ClassRegistrations
                 (LearnerFirstName, LearnerSurname, Grade, Email, SchoolName, ParentFullName, ParentCell, LearnerCell)
                 VALUES
-                (@LearnerFirstName, @LearnerSurname, @Grade, @Email, @SchoolName, @ParentFullName, @ParentCell, @LearnerCell)"";
-                VALUES
-                (@LearnerFirstName, @LearnerSurname, @Grade, @Email, @SchoolName, @ParentFullName, @ParentCell)";
+                (@LearnerFirstName, @LearnerSurname, @Grade, @Email, @SchoolName, @ParentFullName, @ParentCell, @LearnerCell)";
             string SqlDataSource = _configuration.GetConnectionString("mathebe");
 
             using (SqlConnection conn = new SqlConnection(SqlDataSource))
