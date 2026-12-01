@@ -95,7 +95,7 @@ namespace extra_classes.Controllers
                 success = true,
                 emailSent,
                 message = emailSent
-    ? "Registration received! Please check your email for details about testing the app."
+    ? "Thank you for registering! We've sent you an email with everything you need to know about testing the app."
     : "Registration received, but we could not send the confirmation email. Please contact us to complete your registration."
             });
         }
@@ -152,10 +152,10 @@ namespace extra_classes.Controllers
 
             string emailText = $"Dear {firstName},\n\n" +
                                $"Welcome to Ithute Remote! Thank you for registering.\n\n" +
-                               $"You will be testing our app before it officially launches, so please take your time to explore it and get comfortable using it.\n\n" +
-                               $"Once the app is launched, your first month will be free of charge, with full access to all our services.\n\n" + 
+                               $"You will be testing our app before it officially launches, take your time to explore it and get comfortable using it.\n\n" +
+                               $"Once the app is launched, your first month will be free of charge, with full access to all our services.\n\n" +
                                $"Please note: this offer is only available to learners who complete all the lessons and quizzes in the app and share their feedback with us.\n\n" +
-                               $"If you have any questions, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
+                               $"To get started, please wait a few hours. We will send you your login password so you can begin testing the app.\n\n" + $"If you have any questions, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
                                $"Best regards,\n" +
                                $"The Ithute Remote Team";
 
