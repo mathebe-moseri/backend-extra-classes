@@ -86,11 +86,11 @@ namespace extra_classes.Controllers
 
             string body =
                 $"Hi {learner.FirstName},\n\n" +
-                $"Your Sesi-Mathebe Remote Learn login code is: {code}\n\n" +
+                $"Your Sesi Mathebe RL login code is: {code}\n\n" +
                 $"It expires in {CodeMinutes} minutes. If you did not ask for this code, you can ignore this email.\n\n" +
-                $"The Sesi-Mathebe Remote Learn Team";
+                $"The Sesi Mathebe RL Team";
 
-            bool sent = await SendEmail(learner.Email, "Your Sesi-Mathebe Remote Learn login code", body);
+            bool sent = await SendEmail(learner.Email, "Your Sesi Mathebe RL login code", body);
             if (!sent)
                 Console.WriteLine($"Login code could not be emailed to registration {learner.Id}.");
 

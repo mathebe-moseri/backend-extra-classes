@@ -28,7 +28,7 @@ namespace extra_classes.Services
                 }
 
                 var msg = new MimeMessage();
-                msg.From.Add(new MailboxAddress("Sesi-Mathebe Remote Learn", from));
+                msg.From.Add(new MailboxAddress("Sesi Mathebe RL", from));
                 msg.To.Add(toBox);
                 msg.Subject = subject;
                 msg.Body = new TextPart("plain") { Text = body };

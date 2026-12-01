@@ -146,16 +146,16 @@ namespace extra_classes.Controllers
         {
 
             string emailText = $"Dear {firstName},\n\n" +
-                               $"Welcome to Sesi-Mathebe Remote Learn! Thank you for registering.\n\n" +
+                               $"Welcome to Sesi Mathebe RL! Thank you for registering.\n\n" +
                                $"We are pleased to confirm that you are now registered to join our classes.\n\n" +
                                $"We will send you your login details soon.\n\n" +
                                $"If you have any questions, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
                                $"Best regards,\n" +
-                               $"The Sesi-Mathebe Remote Learn Team";
+                               $"The Sesi Mathebe RL Team";
 
             return await SendEmail(
                 toEmail,
-                "Welcome to Sesi-Mathebe Remote Learn",
+                "Welcome to Sesi Mathebe RL",
                 emailText);
         }
 
@@ -185,7 +185,7 @@ namespace extra_classes.Controllers
                 }
 
                 var message = new MimeMessage();
-                message.From.Add(new MailboxAddress("Sesi-Mathebe Remote Learn", fromAddress));
+                message.From.Add(new MailboxAddress("Sesi Mathebe RL", fromAddress));
                 message.To.Add(toMailbox);
                 message.Subject = subject;
 

@@ -213,15 +213,15 @@ SET PasswordHash = @H, AccessActivated = 1, PaymentVerified = 1,
             string body =
                 $"Dear {firstName},\n\n" +
                 "Great news! We have received and verified your proof of payment, signed contract and school report card. " +
-                "Your access to Sesi-Mathebe Remote Learn is now active.\n\n" +
+                "Your access to Sesi Mathebe RL is now active.\n\n" +
                 "Your login details:\n" +
                 $"Email: {toEmail}\n" +
                 $"Temporary password: {tempPassword}\n\n" +
                 "To log in, open our website and click the Log in button. You will be asked to choose your own password the first time you log in.\n\n" +
                 "If you have any questions, reply to this email.\n\n" +
-                "Best regards,\nThe Sesi-Mathebe Remote Learn Team";
+                "Best regards,\nThe Sesi Mathebe RL Team";
 
-            return _email.SendAsync(toEmail, "Your access to Sesi-Mathebe Remote Learn is active", body);
+            return _email.SendAsync(toEmail, "Your access to Sesi Mathebe RL is active", body);
         }
 
         // ---------- Quiz attempts: learner saves one ----------
