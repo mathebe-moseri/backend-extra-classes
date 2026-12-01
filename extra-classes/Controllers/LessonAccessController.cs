@@ -86,11 +86,11 @@ namespace extra_classes.Controllers
 
             string body =
                 $"Hi {learner.FirstName},\n\n" +
-                $"Your Ithute Remote login code is: {code}\n\n" +
+                $"Your Sesi-Mathebe Remote Learn login code is: {code}\n\n" +
                 $"It expires in {CodeMinutes} minutes. If you did not ask for this code, you can ignore this email.\n\n" +
-                $"The Ithute Remote Team";
+                $"The Sesi-Mathebe Remote Learn Team";
 
-            bool sent = await SendEmail(learner.Email, "Your Ithute Remote login code", body);
+            bool sent = await SendEmail(learner.Email, "Your Sesi-Mathebe Remote Learn login code", body);
             if (!sent)
                 Console.WriteLine($"Login code could not be emailed to registration {learner.Id}.");
 
@@ -292,7 +292,7 @@ namespace extra_classes.Controllers
                 }
 
                 var message = new MimeMessage();
-                message.From.Add(new MailboxAddress("Ithute Remote", from));
+                message.From.Add(new MailboxAddress("Sesi Mathebe Remote Learn", from));
                 message.To.Add(MailboxAddress.Parse(to));
                 message.Subject = subject;
                 message.Body = new TextPart("plain") { Text = body };

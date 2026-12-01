@@ -95,7 +95,7 @@ namespace extra_classes.Controllers
                 success = true,
                 emailSent,
                 message = emailSent
-    ? "Thank you for registering! We've sent you an email with everything you need to know about testing the app."
+    ? "Thank you for registering! We've sent you a welcome email, and we will send your login details soon."
     : "Registration received, but we could not send the confirmation email. Please contact us to complete your registration."
             });
         }
@@ -144,23 +144,18 @@ namespace extra_classes.Controllers
 
         private async Task<bool> SendWelcomeEmail(string toEmail, string firstName)
         {
-            string ownerEmail = OwnerAddress();
-
-
-
-            string contractPath = System.IO.Path.Combine(AppContext.BaseDirectory, "Documents", "learner_contract.pdf");
 
             string emailText = $"Dear {firstName},\n\n" +
-                               $"Welcome to Ithute Remote! Thank you for registering.\n\n" +
-                               $"Thank you for helping us test our app. We truly appreciate your time and your feedback. Take your time to explore it and get comfortable using it.\n\n" +
-                               $"To get started, please wait a few hours. We will send you your login password so you can begin testing the app.\n\n" + 
+                               $"Welcome to Sesi-Mathebe Remote Learn! Thank you for registering.\n\n" +
+                               $"We are pleased to confirm that you are now registered to join our classes.\n\n" +
+                               $"We will send you your login details soon.\n\n" +
                                $"If you have any questions, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
                                $"Best regards,\n" +
-                               $"The Ithute Remote Team";
+                               $"The Sesi-Mathebe Remote Learn Team";
 
             return await SendEmail(
                 toEmail,
-                "Welcome to Ithute Remote - You're Invited to Test Our App",
+                "Welcome to Sesi-Mathebe Remote Learn",
                 emailText);
         }
 
@@ -190,7 +185,7 @@ namespace extra_classes.Controllers
                 }
 
                 var message = new MimeMessage();
-                message.From.Add(new MailboxAddress("Ithute Remote", fromAddress));
+                message.From.Add(new MailboxAddress("Sesi-Mathebe Remote Learn", fromAddress));
                 message.To.Add(toMailbox);
                 message.Subject = subject;
 
