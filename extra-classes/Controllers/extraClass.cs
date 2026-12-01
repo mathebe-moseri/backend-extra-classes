@@ -151,17 +151,10 @@ namespace extra_classes.Controllers
             string contractPath = System.IO.Path.Combine(AppContext.BaseDirectory, "Documents", "learner_contract.pdf");
 
             string emailText = $"Dear {firstName},\n\n" +
-                               $"Welcome to Ithute Remote! Thank you for registering. We are thrilled to have you join our community of learners.\n\n" +
-                               $"Please find the enrolment contract attached to this email. Kindly have the parent/guardian print, complete and sign it.\n\n" +
-                               $"To complete your registration, please reply to this email and attach the following 3 documents:\n\n" +
-                               $"1. Proof of payment\n" +
-                               $"2. Your latest school report card\n" +
-                               $"3. The signed contract (attached to this email)\n\n" +
-                               $"Please note: you will only be allowed to log in and access your study guide once your payment has been verified, " +
-                               $"your signed contract has been received and your report card has been shared with us.\n\n" +
-                               $"We will let you know as soon as everything has been checked and your access is activated.\n\n" +
-                               $"If you have any questions or need assistance, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
-                               $"We look forward to supporting your learning journey.\n\n" +
+                               $"Welcome to Ithute Remote! Thank you for registering.\n\n" +
+                               $"You will be testing our app before it officially launches, so please take your time to explore it and get comfortable using it.\n\n" +
+                               $"Once the app is launched, your first month will be free of charge, with full access to all our services.\n\n" + $"Please note: this offer is only available to learners who complete all the lessons and quizzes in the app and share their feedback with us.\n\n" +
+                               $"If you have any questions, feel free to reply to this email or contact us at mathebemoseri@gmail.com.\n\n" +
                                $"Best regards,\n" +
                                $"The Ithute Remote Team";
 
